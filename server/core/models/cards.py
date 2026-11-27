@@ -1,7 +1,7 @@
 from __future__ import annotations
 
 import json
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 from enum import StrEnum
 from pathlib import Path
 from typing import Any
@@ -15,7 +15,7 @@ class CardRegistry:
     """Registry of static card definitions."""
 
     def __init__(self) -> None:
-        self.cards: dict[str, Card] = {}
+        self.cards: dict[str, CardDefinition] = {}
 
     def load_from_json(self, file_path: Path) -> None:
         with file_path.open(encoding="utf-8") as file:
@@ -25,18 +25,18 @@ class CardRegistry:
 
         if card_type == "denizen":
             for card_data in card_set["cards"]:
-                card = DenizenCard.from_definition(card_data)
-                self.cards[card.id] = card
+                definition = DenizenDefinition.from_json(card_data)
+                self.cards[definition.id] = definition
 
         elif card_type == "site":
             for card_data in card_set["cards"]:
-                card = SiteCard.from_definition(card_data)
-                self.cards[card.id] = card
+                definition = SiteDefinition.from_json(card_data)
+                self.cards[definition.id] = definition
 
         else:
             raise ValueError(f"Unsupported card type: {card_type!r}")
 
-    def get(self, card_id: str) -> Card:
+    def get(self, card_id: str) -> CardDefinition:
         try:
             return self.cards[card_id]
         except KeyError as error:
@@ -46,9 +46,9 @@ class CardRegistry:
 # ---
 
 
-@dataclass
-class Card:
-    """A base class for all cards in the game."""
+@dataclass(frozen=True, slots=True)
+class CardDefinition:
+    """Immutable attributes shared by all card definitions."""
 
     id: str
     type: str
@@ -63,29 +63,17 @@ class Restriction(StrEnum):
     ADVISER = "adviser"
 
 
-@dataclass
-class DenizenCard(Card):
-    """A card representing a denizen in the game."""
+@dataclass(frozen=True, slots=True)
+class DenizenDefinition(CardDefinition):
+    """A static definition of a denizen card, representing its immutable attributes."""
 
-    # static attributes
     suit: Suit
     restriction: Restriction | None = None
     locked: bool = False
 
-    # mutable attributes
-    faceup: bool = False
-    favor: int = 0
-    secrets: int = 0
-
-    def __post_init__(self) -> None:
-        """Validate game state data on initialization."""
-
-        if self.locked and self.restriction is None:
-            raise ValueError(f"Locked card {self.id!r} has no specified restriction.")
-
     @classmethod
-    def from_definition(cls, data: dict[str, Any]) -> DenizenCard:
-        """Construct a card from static JSON data."""
+    def from_json(cls, data: dict[str, Any]) -> DenizenDefinition:
+        """Construct a denizen definition from static JSON data."""
 
         return cls(
             id=data["id"],
@@ -98,21 +86,59 @@ class DenizenCard(Card):
             locked=data.get("locked", False),
         )
 
+
+@dataclass
+class DenizenCard:
+    """A denizen card in the game, representing both its static and mutable attributes."""
+
+    definition: DenizenDefinition
+    faceup: bool = False
+    favor: int = 0
+    secrets: int = 0
+
+    @property
+    def id(self) -> str:
+        return self.definition.id
+
+    @property
+    def type(self) -> str:
+        return self.definition.type
+
+    @property
+    def name(self) -> str:
+        return self.definition.name
+
+    @property
+    def suit(self) -> Suit:
+        return self.definition.suit
+
+    @property
+    def restriction(self) -> Restriction | None:
+        return self.definition.restriction
+
+    @property
+    def locked(self) -> bool:
+        return self.definition.locked
+
+    @classmethod
+    def from_id(cls, card_id: str, registry: CardRegistry) -> DenizenCard:
+        """Construct a fresh denizen card from its id and the card registry."""
+
+        definition = registry.get(card_id)
+        if not isinstance(definition, DenizenDefinition):
+            raise TypeError(f"Card {definition.id!r} is not a denizen definition.")
+        return cls(definition=definition)
+
     @classmethod
     def from_state(cls, data: dict[str, Any], registry: CardRegistry) -> DenizenCard:
         """Construct a card from mutable game state data."""
 
-        template = registry.get(data["id"])
-        if not isinstance(template, DenizenCard):
-            raise TypeError(f"Card {template.id!r} is not a denizen.")
+        definition = registry.get(data["id"])
+        if not isinstance(definition, DenizenDefinition):
+            raise TypeError(f"Card {definition.id!r} is not a denizen definition.")
 
         return cls(
-            id=template.id,
-            type=template.type,
-            name=template.name,
-            suit=template.suit,
-            restriction=template.restriction,
-            locked=template.locked,
+            definition=definition,
             faceup=data["faceup"],
             favor=data["favor"],
             secrets=data["secrets"],
@@ -132,7 +158,7 @@ class DenizenCard(Card):
 # ---
 
 
-@dataclass
+@dataclass(frozen=True, slots=True)
 class RevealPrompt:
     """Resources to reveal when the site is flipped faceup and during setup."""
 
@@ -149,7 +175,7 @@ class RevealPrompt:
         )
 
 
-@dataclass
+@dataclass(frozen=True, slots=True)
 class BurnCost:
     """Resources to burn as part of the cost to Recover a relic at a site."""
 
@@ -164,7 +190,7 @@ class BurnCost:
         )
 
 
-@dataclass
+@dataclass(frozen=True, slots=True)
 class PayCost:
     """Favor to pay as part of the cost to Recover a relic at a site."""
 
@@ -179,7 +205,7 @@ class PayCost:
         )
 
 
-@dataclass
+@dataclass(frozen=True, slots=True)
 class RecoverCost:
     """The cost to take a relic at the site with Recover."""
 
@@ -197,22 +223,18 @@ class RecoverCost:
         )
 
 
-@dataclass
-class SiteCard(Card):
-    """A card representing a site in the game."""
+@dataclass(frozen=True, slots=True)
+class SiteDefinition(CardDefinition):
+    """A static definition of a site card."""
 
-    # static attributes
     capacity: int
     defense: int = 1
     reveal_prompt: RevealPrompt | None = None
     recover_cost: RecoverCost | None = None
 
-    # mutable attributes
-    faceup: bool = False
-
     @classmethod
-    def from_definition(cls, data: dict[str, Any]) -> SiteCard:
-        """Construct a card from static JSON data."""
+    def from_json(cls, data: dict[str, Any]) -> SiteDefinition:
+        """Construct a site definition from static JSON data."""
 
         reveal_prompt_data = data.get("reveal_prompt")
         recover_cost_data = data.get("recover_cost")
@@ -235,4 +257,80 @@ class SiteCard(Card):
             ),
         )
 
-    # TODO: Implement from_state and to_state methods for SiteCard
+
+@dataclass
+class SiteCard:
+    """A site card composed of its immutable definition and mutable state."""
+
+    definition: SiteDefinition
+    faceup: bool = False
+    favor: int = 0
+    secrets: int = 0
+    denizens: list[DenizenCard] = field(default_factory=list)
+
+    @property
+    def id(self) -> str:
+        return self.definition.id
+
+    @property
+    def type(self) -> str:
+        return self.definition.type
+
+    @property
+    def name(self) -> str:
+        return self.definition.name
+
+    @property
+    def capacity(self) -> int:
+        return self.definition.capacity
+
+    @property
+    def defense(self) -> int:
+        return self.definition.defense
+
+    @property
+    def reveal_prompt(self) -> RevealPrompt | None:
+        return self.definition.reveal_prompt
+
+    @property
+    def recover_cost(self) -> RecoverCost | None:
+        return self.definition.recover_cost
+
+    @classmethod
+    def from_id(cls, card_id: str, registry: CardRegistry) -> SiteCard:
+        """Construct a fresh site card from its id and the card registry."""
+
+        definition = registry.get(card_id)
+        if not isinstance(definition, SiteDefinition):
+            raise TypeError(f"Card {definition.id!r} is not a site definition.")
+        return cls(definition=definition)
+
+    @classmethod
+    def from_state(cls, data: dict[str, Any], registry: CardRegistry) -> SiteCard:
+        """Construct a site card from mutable game state data."""
+
+        definition = registry.get(data["id"])
+        if not isinstance(definition, SiteDefinition):
+            raise TypeError(f"Card {definition.id!r} is not a site definition.")
+
+        return cls(
+            definition=definition,
+            faceup=data["faceup"],
+            favor=data["favor"],
+            secrets=data["secrets"],
+            denizens=[
+                DenizenCard.from_state(denizen, registry)
+                for denizen in data["denizens"]
+            ],
+        )
+
+    def to_state(self) -> dict[str, Any]:
+        """Return a dictionary representation of the card's mutable state."""
+
+        return {
+            "id": self.id,
+            "faceup": self.faceup,
+            "favor": self.favor,
+            "secrets": self.secrets,
+            "denizens": [denizen.to_state() for denizen in self.denizens],
+        }
