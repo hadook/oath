@@ -1,0 +1,134 @@
+{
+    "set": "base",
+    "type": "relic",
+    "image_back": "/images/relics/relic_back.webp",
+    "cards": [
+        {
+            "id": "relic_01",
+            "name": "Sticky Fire",
+            "defense": 2,
+            "image_front": "/images/relics/relic_01.webp"
+        },
+        {
+            "id": "relic_02",
+            "name": "Cursed Cauldron",
+            "defense": 3,
+            "image_front": "/images/relics/relic_02.webp"
+        },
+        {
+            "id": "relic_03",
+            "name": "Brass Horse",
+            "defense": 2,
+            "image_front": "/images/relics/relic_03.webp"
+        },
+        {
+            "id": "relic_04",
+            "name": "Truthful Harp",
+            "defense": 2,
+            "image_front": "/images/relics/relic_04.webp"
+        },
+        {
+            "id": "relic_05",
+            "name": "Grand Mask",
+            "defense": 2,
+            "image_front": "/images/relics/relic_05.webp"
+        },
+        {
+            "id": "relic_06",
+            "name": "Horned Mask",
+            "defense": 2,
+            "image_front": "/images/relics/relic_06.webp"
+        },
+        {
+            "id": "relic_07",
+            "name": "Cup of Plenty",
+            "defense": 2,
+            "image_front": "/images/relics/relic_07.webp"
+        },
+        {
+            "id": "relic_08",
+            "name": "Thistle",
+            "defense": 2,
+            "image_front": "/images/relics/relic_08.webp"
+        },
+        {
+            "id": "relic_09",
+            "name": "Dowsing Sticks",
+            "defense": 3,
+            "image_front": "/images/relics/relic_09.webp"
+        },
+        {
+            "id": "relic_10",
+            "name": "Cracked Horn",
+            "defense": 2,
+            "image_front": "/images/relics/relic_10.webp"
+        },
+        {
+            "id": "relic_11",
+            "name": "Bandit Crown",
+            "defense": 3,
+            "image_front": "/images/relics/relic_11.webp"
+        },
+        {
+            "id": "relic_12",
+            "name": "Ring of Devotion",
+            "defense": 3,
+            "image_front": "/images/relics/relic_12.webp"
+        },
+        {
+            "id": "relic_13",
+            "name": "Skeleton Key",
+            "defense": 3,
+            "image_front": "/images/relics/relic_13.webp"
+        },
+        {
+            "id": "relic_14",
+            "name": "Oracular Pig",
+            "defense": 2,
+            "image_front": "/images/relics/relic_14.webp"
+        },
+        {
+            "id": "relic_15",
+            "name": "Circlet of Command",
+            "defense": 1,
+            "image_front": "/images/relics/relic_15.webp"
+        },
+        {
+            "id": "relic_16",
+            "name": "Ivory Eye",
+            "defense": 2,
+            "image_front": "/images/relics/relic_16.webp"
+        },
+        {
+            "id": "relic_17",
+            "name": "Map",
+            "defense": 3,
+            "image_front": "/images/relics/relic_17.webp"
+        },
+        {
+            "id": "relic_18",
+            "name": "Obsidian Cage",
+            "defense": 2,
+            "image_front": "/images/relics/relic_18.webp"
+        },
+        {
+            "id": "relic_19",
+            "name": "Book of Records",
+            "defense": 2,
+            "image_front": "/images/relics/relic_19.webp"
+        },
+        {
+            "id": "relic_20",
+            "name": "Dragonskin Drum",
+            "defense": 2,
+            "image_front": "/images/relics/relic_20.webp"
+        },
+        {
+            "id": "relic_scepter",
+            "name": "The Grand Scepter",
+            "defense": 5,
+            "image_front": "/images/relics/relic_scepter.webp",
+            "image_back": "/images/relics/relic_scepter_back.webp"
+        }
+    ]
+}
