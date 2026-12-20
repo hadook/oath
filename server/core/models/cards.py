@@ -33,6 +33,11 @@ class CardRegistry:
                 definition = SiteDefinition.from_json(card_data)
                 self.cards[definition.id] = definition
 
+        elif card_type == "relic":
+            for card_data in card_set["cards"]:
+                definition = RelicDefinition.from_json(card_data)
+                self.cards[definition.id] = definition
+
         else:
             raise ValueError(f"Unsupported card type: {card_type!r}")
 
@@ -155,6 +160,84 @@ class DenizenCard:
         }
 
 
+@dataclass(frozen=True, slots=True)
+class RelicDefinition(CardDefinition):
+    """A static definition of a relic card."""
+
+    defense: int
+
+    @classmethod
+    def from_json(cls, data: dict[str, Any]) -> RelicDefinition:
+        """Construct a relic definition from static JSON data."""
+
+        return cls(
+            id=data["id"],
+            type="relic",
+            name=data["name"],
+            defense=data["defense"],
+        )
+
+
+@dataclass
+class RelicCard:
+    """A relic card in the game."""
+
+    definition: RelicDefinition
+    faceup: bool = False
+    favor: int = 0
+    secrets: int = 0
+
+    @property
+    def id(self) -> str:
+        return self.definition.id
+
+    @property
+    def type(self) -> str:
+        return self.definition.type
+
+    @property
+    def name(self) -> str:
+        return self.definition.name
+
+    @property
+    def defense(self) -> int:
+        return self.definition.defense
+
+    @classmethod
+    def from_id(cls, card_id: str, registry: CardRegistry) -> RelicCard:
+        """Construct a relic card from its id and the card registry."""
+
+        definition = registry.get(card_id)
+        if not isinstance(definition, RelicDefinition):
+            raise TypeError(f"Card {definition.id!r} is not a relic definition.")
+        return cls(definition=definition)
+
+    @classmethod
+    def from_state(cls, data: dict[str, Any], registry: CardRegistry) -> RelicCard:
+        """Construct a relic card from game state data."""
+
+        definition = registry.get(data["id"])
+        if not isinstance(definition, RelicDefinition):
+            raise TypeError(f"Card {definition.id!r} is not a relic definition.")
+
+        return cls(
+            definition=definition,
+            faceup=data["faceup"],
+            favor=data["favor"],
+            secrets=data["secrets"],
+        )
+
+    def to_state(self) -> dict[str, Any]:
+        """Return a dictionary representation of the card."""
+
+        return {
+            "id": self.id,
+            "faceup": self.faceup,
+            "favor": self.favor,
+            "secrets": self.secrets,
+        }
+
+
 # ---
 
 
@@ -267,6 +350,7 @@ class SiteCard:
     favor: int = 0
     secrets: int = 0
     denizens: list[DenizenCard] = field(default_factory=list)
+    relics: list[RelicCard] = field(default_factory=list)
 
     @property
     def id(self) -> str:
@@ -322,6 +406,10 @@ class SiteCard:
                 DenizenCard.from_state(denizen, registry)
                 for denizen in data["denizens"]
             ],
+            relics=[
+                RelicCard.from_state(relic, registry)
+                for relic in data.get("relics", [])
+            ],
         )
 
     def to_state(self) -> dict[str, Any]:
@@ -333,4 +421,5 @@ class SiteCard:
             "favor": self.favor,
             "secrets": self.secrets,
             "denizens": [denizen.to_state() for denizen in self.denizens],
+            "relics": [relic.to_state() for relic in self.relics],
         }
