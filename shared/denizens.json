@@ -388,6 +388,934 @@
             "name": "Kindred Warriors",
             "suit": "arcane",
             "image_front": "/images/cards/card_060.webp"
+        },
+        {
+            "id": "denizen_061",
+            "name": "Terror Spells",
+            "suit": "arcane",
+            "image_front": "/images/cards/card_061.webp"
+        },
+        {
+            "id": "denizen_062",
+            "name": "Blood Pact",
+            "suit": "arcane",
+            "image_front": "/images/cards/card_062.webp"
+        },
+        {
+            "id": "denizen_063",
+            "name": "Revelation",
+            "suit": "arcane",
+            "image_front": "/images/cards/card_063.webp"
+        },
+        {
+            "id": "denizen_064",
+            "name": "Observatory",
+            "suit": "arcane",
+            "restriction": "site",
+            "image_front": "/images/cards/card_064.webp"
+        },
+        {
+            "id": "denizen_065",
+            "name": "Plague Engines",
+            "suit": "arcane",
+            "image_front": "/images/cards/card_065.webp"
+        },
+        {
+            "id": "denizen_066",
+            "name": "Gleaming Armor",
+            "suit": "arcane",
+            "restriction": "adviser",
+            "image_front": "/images/cards/card_066.webp"
+        },
+        {
+            "id": "denizen_067",
+            "name": "Bewitch",
+            "suit": "arcane",
+            "image_front": "/images/cards/card_067.webp"
+        },
+        {
+            "id": "denizen_068",
+            "name": "Jinx",
+            "suit": "arcane",
+            "image_front": "/images/cards/card_068.webp"
+        },
+        {
+            "id": "denizen_069",
+            "name": "Tutor",
+            "suit": "arcane",
+            "restriction": "adviser",
+            "image_front": "/images/cards/card_069.webp"
+        },
+        {
+            "id": "denizen_070",
+            "name": "Dream Thief",
+            "suit": "arcane",
+            "image_front": "/images/cards/card_070.webp"
+        },
+        {
+            "id": "denizen_071",
+            "name": "Cracking Ground",
+            "suit": "arcane",
+            "image_front": "/images/cards/card_071.webp"
+        },
+        {
+            "id": "denizen_072",
+            "name": "Sealing Ward",
+            "suit": "arcane",
+            "restriction": "adviser",
+            "locked": true,
+            "image_front": "/images/cards/card_072.webp"
+        },
+        {
+            "id": "denizen_073",
+            "name": "Initiation Rite",
+            "suit": "arcane",
+            "restriction": "adviser",
+            "locked": true,
+            "image_front": "/images/cards/card_073.webp"
+        },
+        {
+            "id": "denizen_074",
+            "name": "Vow of Silence",
+            "suit": "arcane",
+            "restriction": "adviser",
+            "locked": true,
+            "image_front": "/images/cards/card_074.webp"
+        },
+        {
+            "id": "denizen_075",
+            "name": "Forgotten Vault",
+            "suit": "arcane",
+            "restriction": "site",
+            "image_front": "/images/cards/card_075.webp"
+        },
+        {
+            "id": "denizen_076",
+            "name": "Map Library",
+            "suit": "arcane",
+            "restriction": "site",
+            "image_front": "/images/cards/card_076.webp"
+        },
+        {
+            "id": "denizen_077",
+            "name": "Witch's Bargain",
+            "suit": "arcane",
+            "image_front": "/images/cards/card_077.webp"
+        },
+        {
+            "id": "denizen_078",
+            "name": "Master of Disguise",
+            "suit": "arcane",
+            "restriction": "adviser",
+            "image_front": "/images/cards/card_078.webp"
+        },
+        {
+            "id": "denizen_079",
+            "name": "Charlatan",
+            "suit": "discord",
+            "image_front": "/images/cards/card_079.webp"
+        },
+        {
+            "id": "denizen_080",
+            "name": "Assassin",
+            "suit": "discord",
+            "restriction": "adviser",
+            "locked": true,
+            "image_front": "/images/cards/card_080.webp"
+        },
+        {
+            "id": "denizen_081",
+            "name": "Downtrodden",
+            "suit": "discord",
+            "image_front": "/images/cards/card_081.webp"
+        },
+        {
+            "id": "denizen_082",
+            "name": "Blackmail",
+            "suit": "discord",
+            "image_front": "/images/cards/card_082.webp"
+        },
+        {
+            "id": "denizen_083",
+            "name": "Cracked Sage",
+            "suit": "discord",
+            "image_front": "/images/cards/card_083.webp"
+        },
+        {
+            "id": "denizen_084",
+            "name": "Dissent",
+            "suit": "discord",
+            "image_front": "/images/cards/card_084.webp"
+        },
+        {
+            "id": "denizen_085",
+            "name": "False Prophet",
+            "suit": "discord",
+            "restriction": "adviser",
+            "locked": true,
+            "image_front": "/images/cards/card_085.webp"
+        },
+        {
+            "id": "denizen_086",
+            "name": "Vow of Renewal",
+            "suit": "discord",
+            "restriction": "adviser",
+            "locked": true,
+            "image_front": "/images/cards/card_086.webp"
+        },
+        {
+            "id": "denizen_087",
+            "name": "Zealots",
+            "suit": "discord",
+            "image_front": "/images/cards/card_087.webp"
+        },
+        {
+            "id": "denizen_088",
+            "name": "Royal Ambitions",
+            "suit": "discord",
+            "restriction": "adviser",
+            "locked": true,
+            "image_front": "/images/cards/card_088.webp"
+        },
+        {
+            "id": "denizen_089",
+            "name": "Salt the Earth",
+            "suit": "discord",
+            "restriction": "site",
+            "locked": true,
+            "image_front": "/images/cards/card_089.webp"
+        },
+        {
+            "id": "denizen_090",
+            "name": "Beast Tamer",
+            "suit": "discord",
+            "restriction": "adviser",
+            "image_front": "/images/cards/card_090.webp"
+        },
+        {
+            "id": "denizen_091",
+            "name": "Riots",
+            "suit": "discord",
+            "image_front": "/images/cards/card_091.webp"
+        },
+        {
+            "id": "denizen_092",
+            "name": "Silver Tongue",
+            "suit": "discord",
+            "restriction": "adviser",
+            "locked": true,
+            "image_front": "/images/cards/card_092.webp"
+        },
+        {
+            "id": "denizen_093",
+            "name": "Gambling Hall",
+            "suit": "discord",
+            "restriction": "site",
+            "image_front": "/images/cards/card_093.webp"
+        },
+        {
+            "id": "denizen_094",
+            "name": "Boiling Lake",
+            "suit": "discord",
+            "restriction": "site",
+            "locked": true,
+            "image_front": "/images/cards/card_094.webp"
+        },
+        {
+            "id": "denizen_095",
+            "name": "Relic Thief",
+            "suit": "discord",
+            "restriction": "adviser",
+            "image_front": "/images/cards/card_095.webp"
+        },
+        {
+            "id": "denizen_096",
+            "name": "Enchantress",
+            "suit": "discord",
+            "restriction": "adviser",
+            "image_front": "/images/cards/card_096.webp"
+        },
+        {
+            "id": "denizen_097",
+            "name": "Insomnia",
+            "suit": "discord",
+            "restriction": "adviser",
+            "locked": true,
+            "image_front": "/images/cards/card_097.webp"
+        },
+        {
+            "id": "denizen_098",
+            "name": "Sneak Attack",
+            "suit": "discord",
+            "restriction": "adviser",
+            "image_front": "/images/cards/card_098.webp"
+        },
+        {
+            "id": "denizen_099",
+            "name": "Gossip",
+            "suit": "discord",
+            "restriction": "site",
+            "image_front": "/images/cards/card_099.webp"
+        },
+        {
+            "id": "denizen_100",
+            "name": "Bandit Chief",
+            "suit": "discord",
+            "restriction": "site",
+            "image_front": "/images/cards/card_100.webp"
+        },
+        {
+            "id": "denizen_101",
+            "name": "Chaos Cult",
+            "suit": "discord",
+            "restriction": "adviser",
+            "image_front": "/images/cards/card_101.webp"
+        },
+        {
+            "id": "denizen_102",
+            "name": "Slander",
+            "suit": "discord",
+            "image_front": "/images/cards/card_102.webp"
+        },
+        {
+            "id": "denizen_103",
+            "name": "Code of Honor",
+            "suit": "order",
+            "image_front": "/images/cards/card_103.webp"
+        },
+        {
+            "id": "denizen_104",
+            "name": "Outriders",
+            "suit": "order",
+            "image_front": "/images/cards/card_104.webp"
+        },
+        {
+            "id": "denizen_105",
+            "name": "Messenger",
+            "suit": "order",
+            "image_front": "/images/cards/card_105.webp"
+        },
+        {
+            "id": "denizen_106",
+            "name": "Field Promotion",
+            "suit": "order",
+            "image_front": "/images/cards/card_106.webp"
+        },
+        {
+            "id": "denizen_107",
+            "name": "Palanquin",
+            "suit": "order",
+            "restriction": "adviser",
+            "image_front": "/images/cards/card_107.webp"
+        },
+        {
+            "id": "denizen_108",
+            "name": "Shield Wall",
+            "suit": "order",
+            "image_front": "/images/cards/card_108.webp"
+        },
+        {
+            "id": "denizen_109",
+            "name": "Military Parade",
+            "suit": "order",
+            "image_front": "/images/cards/card_109.webp"
+        },
+        {
+            "id": "denizen_110",
+            "name": "Tome Guardians",
+            "suit": "order",
+            "restriction": "site",
+            "image_front": "/images/cards/card_110.webp"
+        },
+        {
+            "id": "denizen_111",
+            "name": "Tyrant",
+            "suit": "order",
+            "restriction": "adviser",
+            "locked": true,
+            "image_front": "/images/cards/card_111.webp"
+        },
+        {
+            "id": "denizen_112",
+            "name": "Forced Labor",
+            "suit": "order",
+            "restriction": "site",
+            "image_front": "/images/cards/card_112.webp"
+        },
+        {
+            "id": "denizen_113",
+            "name": "Secret Police",
+            "suit": "order",
+            "restriction": "site",
+            "image_front": "/images/cards/card_113.webp"
+        },
+        {
+            "id": "denizen_114",
+            "name": "Specialist",
+            "suit": "order",
+            "image_front": "/images/cards/card_114.webp"
+        },
+        {
+            "id": "denizen_115",
+            "name": "Captains",
+            "suit": "order",
+            "restriction": "site",
+            "image_front": "/images/cards/card_115.webp"
+        },
+        {
+            "id": "denizen_116",
+            "name": "Siege Engines",
+            "suit": "order",
+            "image_front": "/images/cards/card_116.webp"
+        },
+        {
+            "id": "denizen_117",
+            "name": "Royal Tax",
+            "suit": "order",
+            "image_front": "/images/cards/card_117.webp"
+        },
+        {
+            "id": "denizen_118",
+            "name": "Toll Roads",
+            "suit": "order",
+            "restriction": "site",
+            "image_front": "/images/cards/card_118.webp"
+        },
+        {
+            "id": "denizen_119",
+            "name": "Curfew",
+            "suit": "order",
+            "restriction": "site",
+            "image_front": "/images/cards/card_119.webp"
+        },
+        {
+            "id": "denizen_120",
+            "name": "Knights Errant",
+            "suit": "order",
+            "image_front": "/images/cards/card_120.webp"
+        },
+        {
+            "id": "denizen_121",
+            "name": "Vow of Obedience",
+            "suit": "order",
+            "restriction": "adviser",
+            "locked": true,
+            "image_front": "/images/cards/card_121.webp"
+        },
+        {
+            "id": "denizen_122",
+            "name": "Hunting Party",
+            "suit": "order",
+            "image_front": "/images/cards/card_122.webp"
+        },
+        {
+            "id": "denizen_123",
+            "name": "Council Seat",
+            "suit": "order",
+            "restriction": "adviser",
+            "locked": true,
+            "image_front": "/images/cards/card_123.webp"
+        },
+        {
+            "id": "denizen_124",
+            "name": "Encirclement",
+            "suit": "order",
+            "image_front": "/images/cards/card_124.webp"
+        },
+        {
+            "id": "denizen_125",
+            "name": "Peace Envoy",
+            "suit": "order",
+            "image_front": "/images/cards/card_125.webp"
+        },
+        {
+            "id": "denizen_126",
+            "name": "Relic Hunter",
+            "suit": "order",
+            "image_front": "/images/cards/card_126.webp"
+        },
+        {
+            "id": "denizen_127",
+            "name": "Homesteaders",
+            "suit": "hearth",
+            "image_front": "/images/cards/card_127.webp"
+        },
+        {
+            "id": "denizen_128",
+            "name": "Crop Rotation",
+            "suit": "hearth",
+            "image_front": "/images/cards/card_128.webp"
+        },
+        {
+            "id": "denizen_129",
+            "name": "A Round of Ale",
+            "suit": "hearth",
+            "restriction": "site",
+            "locked": true,
+            "image_front": "/images/cards/card_129.webp"
+        },
+        {
+            "id": "denizen_130",
+            "name": "Land Warden",
+            "suit": "hearth",
+            "image_front": "/images/cards/card_130.webp"
+        },
+        {
+            "id": "denizen_131",
+            "name": "Charming Friend",
+            "suit": "hearth",
+            "restriction": "adviser",
+            "image_front": "/images/cards/card_131.webp"
+        },
+        {
+            "id": "denizen_132",
+            "name": "Village Constable",
+            "suit": "hearth",
+            "restriction": "site",
+            "image_front": "/images/cards/card_132.webp"
+        },
+        {
+            "id": "denizen_133",
+            "name": "Family Heirloom",
+            "suit": "hearth",
+            "restriction": "adviser",
+            "locked": true,
+            "image_front": "/images/cards/card_133.webp"
+        },
+        {
+            "id": "denizen_134",
+            "name": "News from Alfar",
+            "suit": "hearth",
+            "image_front": "/images/cards/card_134.webp"
+        },
+        {
+            "id": "denizen_135",
+            "name": "Levelers",
+            "suit": "hearth",
+            "image_front": "/images/cards/card_135.webp"
+        },
+        {
+            "id": "denizen_136",
+            "name": "Fabled Feast",
+            "suit": "hearth",
+            "image_front": "/images/cards/card_136.webp"
+        },
+        {
+            "id": "denizen_137",
+            "name": "The Great Levy",
+            "suit": "hearth",
+            "image_front": "/images/cards/card_137.webp"
+        },
+        {
+            "id": "denizen_138",
+            "name": "Hearts and Minds",
+            "suit": "hearth",
+            "restriction": "site",
+            "image_front": "/images/cards/card_138.webp"
+        },
+        {
+            "id": "denizen_139",
+            "name": "Relic Breaker",
+            "suit": "hearth",
+            "image_front": "/images/cards/card_139.webp"
+        },
+        {
+            "id": "denizen_140",
+            "name": "Book Binders",
+            "suit": "hearth",
+            "restriction": "adviser",
+            "image_front": "/images/cards/card_140.webp"
+        },
+        {
+            "id": "denizen_141",
+            "name": "Ballot Box",
+            "suit": "hearth",
+            "restriction": "site",
+            "image_front": "/images/cards/card_141.webp"
+        },
+        {
+            "id": "denizen_142",
+            "name": "Saddle Makers",
+            "suit": "hearth",
+            "restriction": "adviser",
+            "image_front": "/images/cards/card_142.webp"
+        },
+        {
+            "id": "denizen_143",
+            "name": "Herald",
+            "suit": "hearth",
+            "restriction": "adviser",
+            "image_front": "/images/cards/card_143.webp"
+        },
+        {
+            "id": "denizen_144",
+            "name": "Rowdy Pub",
+            "suit": "hearth",
+            "restriction": "site",
+            "image_front": "/images/cards/card_144.webp"
+        },
+        {
+            "id": "denizen_145",
+            "name": "Vow of Peace",
+            "suit": "hearth",
+            "restriction": "adviser",
+            "locked": true,
+            "image_front": "/images/cards/card_145.webp"
+        },
+        {
+            "id": "denizen_146",
+            "name": "Deed Writer",
+            "suit": "hearth",
+            "image_front": "/images/cards/card_146.webp"
+        },
+        {
+            "id": "denizen_147",
+            "name": "Salad Days",
+            "suit": "hearth",
+            "image_front": "/images/cards/card_147.webp"
+        },
+        {
+            "id": "denizen_148",
+            "name": "Marriage",
+            "suit": "hearth",
+            "restriction": "adviser",
+            "locked": true,
+            "image_front": "/images/cards/card_148.webp"
+        },
+        {
+            "id": "denizen_149",
+            "name": "Hospital",
+            "suit": "hearth",
+            "restriction": "site",
+            "image_front": "/images/cards/card_149.webp"
+        },
+        {
+            "id": "denizen_150",
+            "name": "Awaited Return",
+            "suit": "hearth",
+            "image_front": "/images/cards/card_150.webp"
+        },
+        {
+            "id": "denizen_151",
+            "name": "Convoys",
+            "suit": "nomad",
+            "restriction": "site",
+            "image_front": "/images/cards/card_151.webp"
+        },
+        {
+            "id": "denizen_152",
+            "name": "Vow of Kinship",
+            "suit": "nomad",
+            "restriction": "adviser",
+            "locked": true,
+            "image_front": "/images/cards/card_152.webp"
+        },
+        {
+            "id": "denizen_153",
+            "name": "Wild Mounts",
+            "suit": "nomad",
+            "image_front": "/images/cards/card_153.webp"
+        },
+        {
+            "id": "denizen_154",
+            "name": "Lancers",
+            "suit": "nomad",
+            "image_front": "/images/cards/card_154.webp"
+        },
+        {
+            "id": "denizen_155",
+            "name": "Mountain Giant",
+            "suit": "nomad",
+            "image_front": "/images/cards/card_155.webp"
+        },
+        {
+            "id": "denizen_156",
+            "name": "Rival Khan",
+            "suit": "nomad",
+            "image_front": "/images/cards/card_156.webp"
+        },
+        {
+            "id": "denizen_157",
+            "name": "Lost Tongue",
+            "suit": "nomad",
+            "restriction": "adviser",
+            "image_front": "/images/cards/card_157.webp"
+        },
+        {
+            "id": "denizen_158",
+            "name": "Special Envoy",
+            "suit": "nomad",
+            "image_front": "/images/cards/card_158.webp"
+        },
+        {
+            "id": "denizen_159",
+            "name": "Resettle",
+            "suit": "nomad",
+            "restriction": "site",
+            "image_front": "/images/cards/card_159.webp"
+        },
+        {
+            "id": "denizen_160",
+            "name": "Oracle",
+            "suit": "nomad",
+            "restriction": "site",
+            "image_front": "/images/cards/card_160.webp"
+        },
+        {
+            "id": "denizen_161",
+            "name": "Pilgrimage",
+            "suit": "nomad",
+            "restriction": "adviser",
+            "image_front": "/images/cards/card_161.webp"
+        },
+        {
+            "id": "denizen_162",
+            "name": "Spell Breaker",
+            "suit": "nomad",
+            "restriction": "site",
+            "image_front": "/images/cards/card_162.webp"
+        },
+        {
+            "id": "denizen_163",
+            "name": "Mounted Patrol",
+            "suit": "nomad",
+            "image_front": "/images/cards/card_163.webp"
+        },
+        {
+            "id": "denizen_164",
+            "name": "Great Crusade",
+            "suit": "nomad",
+            "image_front": "/images/cards/card_164.webp"
+        },
+        {
+            "id": "denizen_165",
+            "name": "Ancient Bloodline",
+            "suit": "nomad",
+            "restriction": "adviser",
+            "image_front": "/images/cards/card_165.webp"
+        },
+        {
+            "id": "denizen_166",
+            "name": "Ancient Pact",
+            "suit": "nomad",
+            "restriction": "adviser",
+            "locked": true,
+            "image_front": "/images/cards/card_166.webp"
+        },
+        {
+            "id": "denizen_167",
+            "name": "Storm Caller",
+            "suit": "nomad",
+            "image_front": "/images/cards/card_167.webp"
+        },
+        {
+            "id": "denizen_168",
+            "name": "Family Wagon",
+            "suit": "nomad",
+            "restriction": "adviser",
+            "image_front": "/images/cards/card_168.webp"
+        },
+        {
+            "id": "denizen_169",
+            "name": "Way Station",
+            "suit": "nomad",
+            "restriction": "site",
+            "image_front": "/images/cards/card_169.webp"
+        },
+        {
+            "id": "denizen_170",
+            "name": "Twin Brother",
+            "suit": "nomad",
+            "restriction": "adviser",
+            "image_front": "/images/cards/card_170.webp"
+        },
+        {
+            "id": "denizen_171",
+            "name": "Hospitality",
+            "suit": "nomad",
+            "restriction": "adviser",
+            "image_front": "/images/cards/card_171.webp"
+        },
+        {
+            "id": "denizen_172",
+            "name": "A Fast Steed",
+            "suit": "nomad",
+            "image_front": "/images/cards/card_172.webp"
+        },
+        {
+            "id": "denizen_173",
+            "name": "Relic Worship",
+            "suit": "nomad",
+            "image_front": "/images/cards/card_173.webp"
+        },
+        {
+            "id": "denizen_174",
+            "name": "Sacred Ground",
+            "suit": "nomad",
+            "restriction": "site",
+            "locked": true,
+            "image_front": "/images/cards/card_174.webp"
+        },
+        {
+            "id": "denizen_175",
+            "name": "Nature Worship",
+            "suit": "beast",
+            "image_front": "/images/cards/card_175.webp"
+        },
+        {
+            "id": "denizen_176",
+            "name": "Birdsong",
+            "suit": "beast",
+            "restriction": "adviser",
+            "image_front": "/images/cards/card_176.webp"
+        },
+        {
+            "id": "denizen_177",
+            "name": "Small Friends",
+            "suit": "beast",
+            "restriction": "adviser",
+            "image_front": "/images/cards/card_177.webp"
+        },
+        {
+            "id": "denizen_178",
+            "name": "Grasping Vines",
+            "suit": "beast",
+            "restriction": "site",
+            "image_front": "/images/cards/card_178.webp"
+        },
+        {
+            "id": "denizen_179",
+            "name": "Threatening Roar",
+            "suit": "beast",
+            "image_front": "/images/cards/card_179.webp"
+        },
+        {
+            "id": "denizen_180",
+            "name": "Fae Merchant",
+            "suit": "beast",
+            "image_front": "/images/cards/card_180.webp"
+        },
+        {
+            "id": "denizen_181",
+            "name": "Second Chance",
+            "suit": "beast",
+            "image_front": "/images/cards/card_181.webp"
+        },
+        {
+            "id": "denizen_182",
+            "name": "Pied Piper",
+            "suit": "beast",
+            "restriction": "adviser",
+            "image_front": "/images/cards/card_182.webp"
+        },
+        {
+            "id": "denizen_183",
+            "name": "Mushrooms",
+            "suit": "beast",
+            "restriction": "site",
+            "image_front": "/images/cards/card_183.webp"
+        },
+        {
+            "id": "denizen_184",
+            "name": "Insect Swarm",
+            "suit": "beast",
+            "restriction": "adviser",
+            "image_front": "/images/cards/card_184.webp"
+        },
+        {
+            "id": "denizen_185",
+            "name": "Vow of Union",
+            "suit": "beast",
+            "restriction": "adviser",
+            "locked": true,
+            "image_front": "/images/cards/card_185.webp"
+        },
+        {
+            "id": "denizen_186",
+            "name": "Giant Python",
+            "suit": "beast",
+            "restriction": "adviser",
+            "image_front": "/images/cards/card_186.webp"
+        },
+        {
+            "id": "denizen_187",
+            "name": "War Tortoise",
+            "suit": "beast",
+            "image_front": "/images/cards/card_187.webp"
+        },
+        {
+            "id": "denizen_188",
+            "name": "New Growth",
+            "suit": "beast",
+            "image_front": "/images/cards/card_188.webp"
+        },
+        {
+            "id": "denizen_189",
+            "name": "Wild Cry",
+            "suit": "beast",
+            "image_front": "/images/cards/card_189.webp"
+        },
+        {
+            "id": "denizen_190",
+            "name": "Animal Host",
+            "suit": "beast",
+            "image_front": "/images/cards/card_190.webp"
+        },
+        {
+            "id": "denizen_191",
+            "name": "Memory of Nature",
+            "suit": "beast",
+            "image_front": "/images/cards/card_191.webp"
+        },
+        {
+            "id": "denizen_192",
+            "name": "Marsh Spirit",
+            "suit": "beast",
+            "restriction": "site",
+            "image_front": "/images/cards/card_192.webp"
+        },
+        {
+            "id": "denizen_193",
+            "name": "Vow of Poverty",
+            "suit": "beast",
+            "restriction": "adviser",
+            "locked": true,
+            "image_front": "/images/cards/card_193.webp"
+        },
+        {
+            "id": "denizen_194",
+            "name": "Forest Council",
+            "suit": "beast",
+            "restriction": "site",
+            "locked": true,
+            "image_front": "/images/cards/card_194.webp"
+        },
+        {
+            "id": "denizen_195",
+            "name": "Walled Garden",
+            "suit": "beast",
+            "restriction": "site",
+            "image_front": "/images/cards/card_195.webp"
+        },
+        {
+            "id": "denizen_196",
+            "name": "Vow of Beastkin",
+            "suit": "beast",
+            "restriction": "adviser",
+            "locked": true,
+            "image_front": "/images/cards/card_196.webp"
+        },
+        {
+            "id": "denizen_197",
+            "name": "Bracken",
+            "suit": "beast",
+            "image_front": "/images/cards/card_197.webp"
+        },
+        {
+            "id": "denizen_198",
+            "name": "Wild Allies",
+            "suit": "beast",
+            "image_front": "/images/cards/card_198.webp"
         }
     ]
 }
