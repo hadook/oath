@@ -224,7 +224,7 @@ In its bottom-left corner, each site has a power ([7](#rule-7)), which is descri
 <a id="rule-2-9"></a>
 ### 2.9 Edifice Cards
 
-Edifices replace denizens in the Chronicle ([8.3.1](#rule-8-3)). Their intact side has a suit ([2.6.1](#rule-2-6-1)) and restriction banner ([7.2](#rule-7-2)). Their ruined side has no suit and cannot be used to Muster or Trade. Both sides have a power ([7](#rule-7)).
+Edifices replace denizens in the Chronicle ([8.3.1](#rule-8-3-1)). Their intact side has a suit ([2.6.1](#rule-2-6-1)) and restriction banner ([7.2](#rule-7-2)). Their ruined side has no suit and cannot be used to Muster or Trade. Both sides have a power ([7](#rule-7)).
 
 
 <a id="rule-2-10"></a>
@@ -957,11 +957,18 @@ If you are an Exile, flip all Citizen boards _(even in the box)_ to their Exile 
 
 Perform these steps in order.
 
-- > `symbol:chancellor` If you are the Chancellor or a Citizen, you may build or repair one edifice: At any site you rule with no edifice, replace any denizen card with the intact edifice card of matching suit from the Archive, returning the replaced denizen to the world deck. Or at any site you rule, you may flip one edifice card from its ruined side to its intact side.
-- Discard all sites on the map except sites that you rule or that have any intact edifices, and shuffle them into the site deck. At each discarded site, discard denizen cards there to any discard pile, return relic cards there to the relic deck, and return ruined edifice cards there to the Archive.
-- Flip any intact edifices at sites you do not rule to their ruined side _(no suit)_, and discard all denizen cards at sites where you flipped an edifice. Set aside any sites with ruins, and their attached ruin, denizen, and relic cards, ordered from the top Cradle site to the bottom Hinterland site.
-- Remove all of the pawns, favor, secrets, and warbands from the map.
-- Fill empty site slots by moving sites, along with their attached denizen, intact edifice, and relic cards, as follows.    1. Fill empty Cradle slots from top to bottom by pushing Cradle sites up, then by moving in Provinces sites from top to bottom, then by moving in Hinterland sites from top to bottom.    2. Fill empty Provinces slots from top to bottom by pushing Provinces sites up, then by moving in Hinterland sites from top to bottom.    3. Fill empty Hinterland slots from top to bottom by pushing Hinterland sites up.    4. Fill empty Hinterland slots from bottom to top by moving in the set-aside sites with ruins from bottom to top. _(Note the reverse order here.)_    5. Fill empty Provinces slots as described in step 4.    6. Fill empty slots with facedown sites from the site deck.    7. In each region with no faceup sites, flip the top site up.
+- <a id="rule-8-3-1"></a>**8.3.1** > `symbol:chancellor` If you are the Chancellor or a Citizen, you may build or repair one edifice: At any site you rule with no edifice, replace any denizen card with the intact edifice card of matching suit from the Archive, returning the replaced denizen to the world deck. Or at any site you rule, you may flip one edifice card from its ruined side to its intact side.
+- <a id="rule-8-3-2"></a>**8.3.2** Discard all sites on the map except sites that you rule or that have any intact edifices, and shuffle them into the site deck. At each discarded site, discard denizen cards there to any discard pile, return relic cards there to the relic deck, and return ruined edifice cards there to the Archive.
+- <a id="rule-8-3-3"></a>**8.3.3** Flip any intact edifices at sites you do not rule to their ruined side _(no suit)_, and discard all denizen cards at sites where you flipped an edifice. Set aside any sites with ruins, and their attached ruin, denizen, and relic cards, ordered from the top Cradle site to the bottom Hinterland site.
+- <a id="rule-8-3-4"></a>**8.3.4** Remove all of the pawns, favor, secrets, and warbands from the map.
+- <a id="rule-8-3-5"></a>**8.3.5** Fill empty site slots by moving sites, along with their attached denizen, intact edifice, and relic cards, as follows.
+  - <a id="rule-8-3-5-1"></a>**8.3.5.1** Fill empty Cradle slots from top to bottom by pushing Cradle sites up, then by moving in Provinces sites from top to bottom, then by moving in Hinterland sites from top to bottom.
+  - <a id="rule-8-3-5-2"></a>**8.3.5.2** Fill empty Provinces slots from top to bottom by pushing Provinces sites up, then by moving in Hinterland sites from top to bottom.
+  - <a id="rule-8-3-5-3"></a>**8.3.5.3** Fill empty Hinterland slots from top to bottom by pushing Hinterland sites up.
+  - <a id="rule-8-3-5-4"></a>**8.3.5.4** Fill empty Hinterland slots from bottom to top by moving in the set-aside sites with ruins from bottom to top. _(Note the reverse order here.)_
+  - <a id="rule-8-3-5-5"></a>**8.3.5.5** Fill empty Provinces slots as described in step 4.
+  - <a id="rule-8-3-5-6"></a>**8.3.5.6** Fill empty slots with facedown sites from the site deck.
+  - <a id="rule-8-3-5-7"></a>**8.3.5.7** In each region with no faceup sites, flip the top site up.
 
 <a id="rule-8-4"></a>
 ### 8.4 Add Six Cards to the World Deck
