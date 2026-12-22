@@ -1,0 +1,37 @@
+{
+    "set": "base",
+    "type": "vision",
+    "image_back": "/images/visions/vision_back.webp",
+    "cards": [
+        {
+            "id": "vision_01",
+            "name": "Conspiracy",
+            "power": null,
+            "image_front": "/images/visions/vision_01.webp"
+        },
+        {
+            "id": "vision_02",
+            "name": "Vision of Faith",
+            "power": null,
+            "image_front": "/images/visions/vision_02.webp"
+        },
+        {
+            "id": "vision_03",
+            "name": "Vision of Rebellion",
+            "power": null,
+            "image_front": "/images/visions/vision_03.webp"
+        },
+        {
+            "id": "vision_04",
+            "name": "Vision of Sanctuary",
+            "power": null,
+            "image_front": "/images/visions/vision_04.webp"
+        },
+        {
+            "id": "vision_05",
+            "name": "Vision of Conquest",
+            "power": null,
+            "image_front": "/images/visions/vision_05.webp"
+        }
+    ]
+}
