@@ -8,8 +8,6 @@ from typing import Any
 
 from .enums import Suit
 
-# ---
-
 
 class CardRegistry:
     """Registry of static card definitions."""
@@ -28,9 +26,9 @@ class CardRegistry:
                 definition = DenizenDefinition.from_json(card_data)
                 self.cards[definition.id] = definition
 
-        elif card_type == "site":
+        elif card_type == "vision":
             for card_data in card_set["cards"]:
-                definition = SiteDefinition.from_json(card_data)
+                definition = VisionDefinition.from_json(card_data)
                 self.cards[definition.id] = definition
 
         elif card_type == "relic":
@@ -38,9 +36,9 @@ class CardRegistry:
                 definition = RelicDefinition.from_json(card_data)
                 self.cards[definition.id] = definition
 
-        elif card_type == "vision":
+        elif card_type == "site":
             for card_data in card_set["cards"]:
-                definition = VisionDefinition.from_json(card_data)
+                definition = SiteDefinition.from_json(card_data)
                 self.cards[definition.id] = definition
 
         else:
@@ -51,6 +49,22 @@ class CardRegistry:
             return self.cards[card_id]
         except KeyError as error:
             raise KeyError(f"Card {card_id!r} not found in registry.") from error
+
+    def from_state(
+        self, data: dict[str, Any]
+    ) -> DenizenCard | VisionCard | RelicCard | SiteCard:
+        """Construct the card represented by state data."""
+
+        definition = self.get(data["id"])
+        if isinstance(definition, DenizenDefinition):
+            return DenizenCard.from_state(data, self)
+        if isinstance(definition, VisionDefinition):
+            return VisionCard.from_state(data, self)
+        if isinstance(definition, RelicDefinition):
+            return RelicCard.from_state(data, self)
+        if isinstance(definition, SiteDefinition):
+            return SiteCard.from_state(data, self)
+        raise TypeError(f"Card {definition.id!r} has an unsupported definition.")
 
 
 # ---
@@ -63,9 +77,6 @@ class CardDefinition:
     id: str
     type: str
     name: str
-
-
-# ---
 
 
 class Restriction(StrEnum):
@@ -166,6 +177,77 @@ class DenizenCard:
 
 
 @dataclass(frozen=True, slots=True)
+class VisionDefinition(CardDefinition):
+    """A static definition of a vision card."""
+
+    power: None = None
+
+    @classmethod
+    def from_json(cls, data: dict[str, Any]) -> VisionDefinition:
+        """Construct a vision definition from static JSON data."""
+
+        return cls(
+            id=data["id"],
+            type="vision",
+            name=data["name"],
+        )
+
+
+@dataclass
+class VisionCard:
+    """A vision card composed of its immutable definition and mutable state."""
+
+    definition: VisionDefinition
+    faceup: bool = False
+
+    @property
+    def id(self) -> str:
+        return self.definition.id
+
+    @property
+    def type(self) -> str:
+        return self.definition.type
+
+    @property
+    def name(self) -> str:
+        return self.definition.name
+
+    @property
+    def power(self) -> None:
+        return self.definition.power
+
+    @classmethod
+    def from_id(cls, card_id: str, registry: CardRegistry) -> VisionCard:
+        """Construct a fresh vision card from its id and the card registry."""
+
+        definition = registry.get(card_id)
+        if not isinstance(definition, VisionDefinition):
+            raise TypeError(f"Card {definition.id!r} is not a vision definition.")
+        return cls(definition=definition)
+
+    @classmethod
+    def from_state(cls, data: dict[str, Any], registry: CardRegistry) -> VisionCard:
+        """Construct a card from mutable game state data."""
+
+        definition = registry.get(data["id"])
+        if not isinstance(definition, VisionDefinition):
+            raise TypeError(f"Card {definition.id!r} is not a vision definition.")
+
+        return cls(definition=definition, faceup=data["faceup"])
+
+    def to_state(self) -> dict[str, Any]:
+        """Return a dictionary representation of the card's mutable state."""
+
+        return {
+            "id": self.id,
+            "faceup": self.faceup,
+        }
+
+
+# ---
+
+
+@dataclass(frozen=True, slots=True)
 class RelicDefinition(CardDefinition):
     """A static definition of a relic card."""
 
@@ -241,77 +323,6 @@ class RelicCard:
             "favor": self.favor,
             "secrets": self.secrets,
         }
-
-
-@dataclass(frozen=True, slots=True)
-class VisionDefinition(CardDefinition):
-    """A static definition of a vision card."""
-
-    power: None = None
-
-    @classmethod
-    def from_json(cls, data: dict[str, Any]) -> VisionDefinition:
-        """Construct a vision definition from static JSON data."""
-
-        return cls(
-            id=data["id"],
-            type="vision",
-            name=data["name"],
-        )
-
-
-@dataclass
-class VisionCard:
-    """A vision card composed of its immutable definition and mutable state."""
-
-    definition: VisionDefinition
-    faceup: bool = False
-
-    @property
-    def id(self) -> str:
-        return self.definition.id
-
-    @property
-    def type(self) -> str:
-        return self.definition.type
-
-    @property
-    def name(self) -> str:
-        return self.definition.name
-
-    @property
-    def power(self) -> None:
-        return self.definition.power
-
-    @classmethod
-    def from_id(cls, card_id: str, registry: CardRegistry) -> VisionCard:
-        """Construct a fresh vision card from its id and the card registry."""
-
-        definition = registry.get(card_id)
-        if not isinstance(definition, VisionDefinition):
-            raise TypeError(f"Card {definition.id!r} is not a vision definition.")
-        return cls(definition=definition)
-
-    @classmethod
-    def from_state(cls, data: dict[str, Any], registry: CardRegistry) -> VisionCard:
-        """Construct a card from mutable game state data."""
-
-        definition = registry.get(data["id"])
-        if not isinstance(definition, VisionDefinition):
-            raise TypeError(f"Card {definition.id!r} is not a vision definition.")
-
-        return cls(definition=definition, faceup=data["faceup"])
-
-    def to_state(self) -> dict[str, Any]:
-        """Return a dictionary representation of the card's mutable state."""
-
-        return {
-            "id": self.id,
-            "faceup": self.faceup,
-        }
-
-
-# ---
 
 
 @dataclass(frozen=True, slots=True)
